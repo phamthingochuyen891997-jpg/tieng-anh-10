@@ -1,12 +1,14 @@
 {
  "name": "Tiếng Anh 10 · Cô Ngọc Huyền",
- "short_name": "Tiếng Anh 10",
+ "short_name": "English 10",
+ "id": "./",
  "description": "Lộ trình tự học Tiếng Anh 10 Global Success",
  "start_url": "./",
  "scope": "./",
- "display": "minimal-ui",
- "background_color": "#FFF7FA",
- "theme_color": "#C41F63",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FFF1E8",
+ "theme_color": "#FBE3D6",
  "lang": "vi",
  "icons": [
   {
@@ -17,7 +19,8 @@
   {
    "src": "icons/icon-512.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icons/icon-maskable-512.png",
