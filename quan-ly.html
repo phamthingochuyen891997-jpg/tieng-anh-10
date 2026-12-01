@@ -50,6 +50,12 @@ h1,h2,h3,h4,h1 *,h2 *{letter-spacing:-.015em;font-weight:500!important}body{font
 .bp10bar button{background:#2E3350!important}.bp10bar button.done{background:#5E9C8F!important}
 .bp10ctx{border-left-color:#E58C7E!important;background:#FDF3EE!important;border-radius:0 16px 16px 0!important}
 .bp10ctx mark{background:#F8D6C8!important}
+
+@media (max-width:640px){.hero{padding-top:96px!important}.hero::before{height:88px!important}
+ .tabs,.tabbar,nav.tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:8px;padding-bottom:4px;scrollbar-width:none}
+ .tab{flex:none!important;white-space:nowrap}}
+.exp .bp10more{border:0;background:none;color:#BE5E50;font:500 .9em var(--body);cursor:pointer;padding:2px 0;text-align:left}
+.exp .bp10fold{display:none}.exp.bp10open .bp10fold{display:block}
 body{background:linear-gradient(180deg,#F8ECE8 0%,#F5E3DE 60%,#F2DCD6 100%) fixed!important;font-family:var(--body)!important;color:#2E3350}
 h1,h2,h3{font-family:var(--display)!important;font-weight:500;color:#2E3350}
 header{position:relative;background:#FDF4EF;border-radius:28px;overflow:hidden;padding:120px 18px 16px!important;box-shadow:var(--shadow)}
