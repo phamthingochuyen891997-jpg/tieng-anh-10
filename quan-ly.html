@@ -1,12 +1,12 @@
 <!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Quản lý học sinh · Tiếng Anh 10</title><meta name="robots" content="noindex">
 <style>
-:root{--bg:#FFF7FA;--card:#fff;--ink:#36141F;--muted:#85596B;--line:#F1CEDB;--accent:#C41F63;--deep:#8E1446;--bad:#B4232C;--ok:#1E7A4D;--soft:#FDE8F0}
+:root{--bg:#F8ECE8;--card:#fff;--ink:#2E3350;--muted:#7D7488;--line:#EDD8D1;--accent:#BE5E50;--deep:#2E3350;--bad:#B4232C;--ok:#1E7A4D;--soft:#FDE8F0}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "DM Sans","Segoe UI",system-ui,sans-serif}
 .wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
 header{display:flex;align-items:center;gap:12px;margin-bottom:18px}.mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--deep),var(--accent));color:#fff;display:grid;place-items:center;font:700 16px Georgia,serif}
 h1{font:700 1.35rem Georgia,serif;margin:0}header small{display:block;color:var(--muted)}header .sp{flex:1}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 4px 18px rgba(120,20,60,.06)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 4px 18px rgba(46,51,80,.06)}
 h2{font:700 1.05rem Georgia,serif;margin:0 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
 label{display:grid;gap:4px;font-weight:600;font-size:.85rem}
@@ -27,6 +27,43 @@ td .e{font-weight:600;word-break:break-all}td .n{color:var(--muted);font-size:.8
 .hide{display:none}
 .tip{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:.88rem;color:var(--deep)}
 @media (max-width:640px){th:nth-child(3),td:nth-child(3){display:none}}
+</style><style>@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap");
+:root{--display:"Lexend","Segoe UI",system-ui,sans-serif!important;--disp:"Lexend","Segoe UI",system-ui,sans-serif!important;--body:"Lexend","Segoe UI",system-ui,sans-serif!important;
+ --shadow:0 2px 4px rgba(46,51,80,.04),0 14px 34px rgba(46,51,80,.09)!important}
+body{background:linear-gradient(180deg,#F8ECE8 0%,#F5E3DE 60%,#F2DCD6 100%) fixed!important;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h1 *,h2 *{letter-spacing:-.015em;font-weight:500!important}body{font-weight:300}b,strong,.btn,.tab{font-weight:500!important}.opt{font-weight:400}
+.card,.q,.lis,.th,.box,.passage,.week,.stat,.phase,.next{border-radius:24px!important}
+.card,.q,.week{box-shadow:var(--shadow)!important;border-color:#EFDCD6!important}
+.btn,.tab,.opt,button.opt{border-radius:16px!important}
+.tab[aria-selected="true"]{background:#2E3350!important;color:#fff!important;border-color:#2E3350!important}
+.opt{background:#FFFCFA!important}.opt:hover{background:#FCEFEA!important}
+.opt.right{background:#E3F1EC!important;border-color:#5E9C8F!important}.opt.wrong{background:#FBE5E0!important;border-color:#D98C7E!important}
+.q .stem .n{background:#2E3350!important;color:#fff!important;border-radius:999px!important}
+/* hero: illustrated banner on top, text on cream card */
+.hero{background:#FDF4EF!important;color:#2E3350!important;padding:150px 18px 22px!important;border-radius:0 0 32px 32px;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:140px;background:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20220%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23E9E4F2%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23D8D3EC%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22220%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2230%22%20fill%3D%22%23FCE7C8%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2242%22%20fill%3D%22%23FCE7C8%22%20opacity%3D%22.35%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%2220%22%20fill%3D%22%23FCE7C8%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2240%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2228%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M0%20150%20Q70%2080%20150%20140%20T300%20120%20T400%20135%20V220%20H0Z%22%20fill%3D%22%238FAFB3%22%20opacity%3D%22.75%22/%3E%3Cpath%20d%3D%22M0%20165%20Q90%20105%20190%20160%20T400%20150%20V220%20H0Z%22%20fill%3D%22%23F2B8A0%22/%3E%3Cpath%20d%3D%22M120%20178%20Q230%20120%20330%20170%20T400%20168%20V220%20H120Z%22%20fill%3D%22%23E58C7E%22/%3E%3Cpath%20d%3D%22M0%20195%20Q120%20175%20230%20200%20T400%20192%20V220%20H0Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%2238.5%22%20y%3D%22184%22%20width%3D%223%22%20height%3D%228%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M40%20144%20L47.7%20164.7%20L44.2%20164.7%20L50.5%20180.8%20L45.6%20180.8%20L54%20184%20L26%20184%20L34.4%20180.8%20L29.5%20180.8%20L35.8%20164.7%20L32.3%20164.7%20Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%2260.95%22%20y%3D%22189.8%22%20width%3D%222.0999999999999996%22%20height%3D%225.6%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M62%20161.8%20L67.39%20176.29%20L64.94%20176.29%20L69.35%20187.56%20L65.92%20187.56%20L71.8%20189.8%20L52.2%20189.8%20L58.08%20187.56%20L54.65%20187.56%20L59.06%20176.29%20L56.61%20176.29%20Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%22298.35%22%20y%3D%22173.4%22%20width%3D%223.3000000000000003%22%20height%3D%228.8%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M300%20129.4%20L308.47%20152.17%20L304.62%20152.17%20L311.55%20169.88%20L306.16%20169.88%20L315.4%20173.4%20L284.6%20173.4%20L293.84%20169.88%20L288.45%20169.88%20L295.38%20152.17%20L291.53%20152.17%20Z%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M150%2070%20q6%20-6%2012%200%20q6%20-6%2012%200%22%20stroke%3D%22%232E3350%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M182%2082%20q4%20-4%208%200%20q4%20-4%208%200%22%20stroke%3D%22%232E3350%22%20stroke-width%3D%221.4%22%20fill%3D%22none%22/%3E%3C/svg%3E") center 70%/cover no-repeat;z-index:0}
+.hero>*{position:relative;z-index:1}.hero h1{color:#2E3350!important}.hero h1 em{color:#BE5E50!important}
+.hero .school{color:#BE5E50!important;opacity:1!important}.hero .sub{color:#5B5670!important}
+.bp10info{color:#2E3350!important;border-color:#D9C2BA!important;background:#fff!important}
+@media (min-width:900px){.hero{padding-top:200px!important}.hero::before{height:190px}}
+.bp10bar a{background:#fff!important;color:#2E3350!important;border:0!important}
+.bp10bar button{background:#2E3350!important}.bp10bar button.done{background:#5E9C8F!important}
+.bp10ctx{border-left-color:#E58C7E!important;background:#FDF3EE!important;border-radius:0 16px 16px 0!important}
+.bp10ctx mark{background:#F8D6C8!important}
+body{background:linear-gradient(180deg,#F8ECE8 0%,#F5E3DE 60%,#F2DCD6 100%) fixed!important;font-family:var(--body)!important;color:#2E3350}
+h1,h2,h3{font-family:var(--display)!important;font-weight:500;color:#2E3350}
+header{position:relative;background:#FDF4EF;border-radius:28px;overflow:hidden;padding:120px 18px 16px!important;box-shadow:var(--shadow)}
+header::before{content:"";position:absolute;left:0;right:0;top:0;height:110px;background:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20220%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23E9E4F2%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23D8D3EC%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22220%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2230%22%20fill%3D%22%23FCE7C8%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2242%22%20fill%3D%22%23FCE7C8%22%20opacity%3D%22.35%22/%3E%3Ccircle%20cx%3D%22138%22%20cy%3D%2280%22%20r%3D%2220%22%20fill%3D%22%23FCE7C8%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2240%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2228%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M0%20150%20Q70%2080%20150%20140%20T300%20120%20T400%20135%20V220%20H0Z%22%20fill%3D%22%238FAFB3%22%20opacity%3D%22.75%22/%3E%3Cpath%20d%3D%22M0%20165%20Q90%20105%20190%20160%20T400%20150%20V220%20H0Z%22%20fill%3D%22%23F2B8A0%22/%3E%3Cpath%20d%3D%22M120%20178%20Q230%20120%20330%20170%20T400%20168%20V220%20H120Z%22%20fill%3D%22%23E58C7E%22/%3E%3Cpath%20d%3D%22M0%20195%20Q120%20175%20230%20200%20T400%20192%20V220%20H0Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%2238.5%22%20y%3D%22184%22%20width%3D%223%22%20height%3D%228%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M40%20144%20L47.7%20164.7%20L44.2%20164.7%20L50.5%20180.8%20L45.6%20180.8%20L54%20184%20L26%20184%20L34.4%20180.8%20L29.5%20180.8%20L35.8%20164.7%20L32.3%20164.7%20Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%2260.95%22%20y%3D%22189.8%22%20width%3D%222.0999999999999996%22%20height%3D%225.6%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M62%20161.8%20L67.39%20176.29%20L64.94%20176.29%20L69.35%20187.56%20L65.92%20187.56%20L71.8%20189.8%20L52.2%20189.8%20L58.08%20187.56%20L54.65%20187.56%20L59.06%20176.29%20L56.61%20176.29%20Z%22%20fill%3D%22%232E3350%22/%3E%3Crect%20x%3D%22298.35%22%20y%3D%22173.4%22%20width%3D%223.3000000000000003%22%20height%3D%228.8%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M300%20129.4%20L308.47%20152.17%20L304.62%20152.17%20L311.55%20169.88%20L306.16%20169.88%20L315.4%20173.4%20L284.6%20173.4%20L293.84%20169.88%20L288.45%20169.88%20L295.38%20152.17%20L291.53%20152.17%20Z%22%20fill%3D%22%232E3350%22/%3E%3Cpath%20d%3D%22M150%2070%20q6%20-6%2012%200%20q6%20-6%2012%200%22%20stroke%3D%22%232E3350%22%20stroke-width%3D%221.6%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M182%2082%20q4%20-4%208%200%20q4%20-4%208%200%22%20stroke%3D%22%232E3350%22%20stroke-width%3D%221.4%22%20fill%3D%22none%22/%3E%3C/svg%3E") center 70%/cover no-repeat}
+header>*{position:relative}
+.mark{background:#2E3350!important;border-radius:16px!important;font-family:var(--display)!important;font-weight:500!important}
+.card{border-radius:24px!important;border-color:#EFDCD6!important;box-shadow:var(--shadow)!important;background:#FFFCFA!important}
+.btn{background:#2E3350!important}.btn.ghost{background:#fff!important;color:#2E3350!important;border:1.5px solid #EAD3CB!important}
+.stat{background:#FFFCFA!important;color:#2E3350!important;border-radius:22px!important;box-shadow:var(--shadow);border:0!important}
+.stat b{color:#BE5E50!important;font-family:var(--display)!important}
+input,select,textarea{border-radius:14px!important;border-color:#EAD3CB!important;background:#fff!important}
+th{background:#FBE7DE;color:#2E3350!important}th:first-child{border-radius:12px 0 0 12px}th:last-child{border-radius:0 12px 12px 0}
+td{border-color:#F1E1DB!important}
+a{color:#BE5E50}
 </style></head><body><div class="wrap">
 <header><div class="mark">10</div><div><h1>Quản lý học viên</h1><small>Lộ trình Tiếng Anh 10 Global Success · chỉ cô Huyền đăng nhập được</small></div><div class="sp"></div><button class="btn ghost sm hide" id="out">Đăng xuất</button></header>
 
